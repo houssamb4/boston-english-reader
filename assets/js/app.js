@@ -1,9 +1,3 @@
-/* Lesson reader: renders slides from window.LESSON_SLIDES, builds the sidebar,
- * and wires up navigation (buttons, thumbnails, keyboard).
- *
- * To change a slide's content, edit assets/js/slides-data.js.
- * To change a slide's sidebar title, edit SLIDE_TITLES below.
- */
 (() => {
     const wrapper = document.getElementById('slides-wrapper');
     if (!wrapper) return;
@@ -24,9 +18,6 @@
         'New Language',
     ];
 
-    // ---------------------------------------------------------------------
-    // Render slides
-    // ---------------------------------------------------------------------
     const slideEls = slidesData.map((content, i) => {
         const slide = document.createElement('div');
         slide.className = 'slide' + (i === 0 ? ' active' : ' next');
@@ -42,9 +33,6 @@
         return slide;
     });
 
-    // ---------------------------------------------------------------------
-    // Build sidebar thumbnails
-    // ---------------------------------------------------------------------
     const sidebarList = document.getElementById('sidebar-list');
     const thumbs = [];
     if (sidebarList) {
@@ -67,9 +55,6 @@
         });
     }
 
-    // ---------------------------------------------------------------------
-    // Navigation
-    // ---------------------------------------------------------------------
     const footer = document.getElementById('slide-index-footer');
     const headerMobile = document.getElementById('slide-index-header-mobile');
     let current = 0;

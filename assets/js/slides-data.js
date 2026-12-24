@@ -1,7 +1,4 @@
-/* Slide content for the A2 Advanced Unit 4 lesson reader.
- * Each entry is the full HTML document rendered inside a slide iframe.
- * Edit a slide's HTML here to change what that slide shows.
- */
+/* Edit a slide's HTML here to change what that slide shows. */
 window.LESSON_SLIDES = [
   /* Slide 1 */
   `<!DOCTYPE html>

@@ -1,6 +1,3 @@
-/* Analytics: Google Analytics (gtag) + Meta Pixel, plus CTA click tracking.
- * Loaded from index.html. The lesson slug is read from <body data-lesson="...">.
- */
 (() => {
     const lesson = document.body.dataset.lesson || '';
     const signupUrl = document.body.dataset.signupUrl || '';
@@ -35,7 +32,6 @@
     window.fbq('init', pixelId);
     window.fbq('track', 'PageView');
 
-    // The first slide moves the intro links into its iframe. Direct listeners move with them.
     function track(link, name, placement) {
         link?.addEventListener('click', () => {
             const params = {
