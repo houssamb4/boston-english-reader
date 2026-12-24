@@ -1,0 +1,20 @@
+/* ==========================================================================
+   Boston English Center — A2 Advanced Unit 4 "Common Complaints"
+   Custom styles (extracted from inline <style> blocks in index.html)
+   ========================================================================== */
+
+/* --- First-slide YouTube helper ------------------------------------------ */
+#slides-wrapper:has(> .slide:first-of-type.active) + #reader-first-slide-youtube:not([hidden]) {
+    display: inline-flex;
+}
+
+/* --- Standalone slide navigation -----------------------------------------
+   The remote reader bundle is unavailable offline, so slide visibility is
+   controlled here. Only the active slide is shown. */
+#slides-wrapper > .slide { display: none; }
+#slides-wrapper > .slide.active { display: block; }
+
+.sidebar-thumb.active {
+    border-color: var(--brand, #4f46e5);
+    background: color-mix(in srgb, var(--brand, #4f46e5) 8%, transparent);
+}

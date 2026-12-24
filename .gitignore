@@ -1,0 +1,22 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Temp / scratch files
+_*.ps1
+_*.py
+_*.txt
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ttsvenv/
+
+# Node (if tooling is added later)
+node_modules/
