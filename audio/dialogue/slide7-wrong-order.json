@@ -1,0 +1,60 @@
+{
+  "id": "slide7-wrong-order",
+  "lines": [
+    {
+      "speaker": "customer",
+      "text": "Excuse me. I think there's a mistake with my order.",
+      "file": "_slide7-wrong-order_00.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "I'm sorry about that. What seems to be the problem?",
+      "file": "_slide7-wrong-order_01.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "I ordered the chicken sandwich, but this looks like beef.",
+      "file": "_slide7-wrong-order_02.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "Let me check your order. You're right. That is beef. I apologize.",
+      "file": "_slide7-wrong-order_03.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "It's okay. Can I please get the chicken sandwich instead?",
+      "file": "_slide7-wrong-order_04.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "Of course. I'll take this back and bring the correct one right away.",
+      "file": "_slide7-wrong-order_05.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "Also, could I get some extra napkins, please?",
+      "file": "_slide7-wrong-order_06.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "Sure. I'll bring napkins with your sandwich.",
+      "file": "_slide7-wrong-order_07.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "Is the chicken sandwich spicy?",
+      "file": "_slide7-wrong-order_08.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "No, it's not spicy. It's made with a mild sauce.",
+      "file": "_slide7-wrong-order_09.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "That sounds good. I'm looking forward to it.",
+      "file": "_slide7-wrong-order_10.mp3"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "slide8-undercooked-steak",
+  "lines": [
+    {
+      "speaker": "customer",
+      "text": "Excuse me, I ordered my steak medium, but it's almost rare.",
+      "file": "_slide8-undercooked-steak_00.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "I apologize for that. Would you like me to have it cooked a bit more?",
+      "file": "_slide8-undercooked-steak_01.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, I would appreciate that. Thank you.",
+      "file": "_slide8-undercooked-steak_02.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "No problem. I'll take it back to the kitchen right away.",
+      "file": "_slide8-undercooked-steak_03.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "Thanks. While you're at it, could you also bring me some fresh fries?",
+      "file": "_slide8-undercooked-steak_04.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "Certainly, I'll have everything sorted for you as quickly as possible.",
+      "file": "_slide8-undercooked-steak_05.mp3"
+    }
+  ]
+}

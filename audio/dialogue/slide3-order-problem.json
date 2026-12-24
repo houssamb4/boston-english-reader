@@ -1,0 +1,30 @@
+{
+  "id": "slide3-order-problem",
+  "lines": [
+    {
+      "speaker": "customer",
+      "text": "Excuse me, I have a problem with my order.",
+      "file": "_slide3-order-problem_00.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "I'm sorry about that. What's wrong?",
+      "file": "_slide3-order-problem_01.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "This isn't what I ordered. I asked for the chicken salad.",
+      "file": "_slide3-order-problem_02.mp3"
+    },
+    {
+      "speaker": "waiter",
+      "text": "I'm very sorry. Let me bring you the right dish.",
+      "file": "_slide3-order-problem_03.mp3"
+    },
+    {
+      "speaker": "customer",
+      "text": "Thank you. I appreciate it.",
+      "file": "_slide3-order-problem_04.mp3"
+    }
+  ]
+}

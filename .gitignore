@@ -17,6 +17,7 @@ __pycache__/
 .venv/
 venv/
 .ttsvenv/
+.ttsvenv2/
 
 # Node (if tooling is added later)
 node_modules/

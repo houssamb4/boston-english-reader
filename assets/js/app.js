@@ -4,6 +4,10 @@
 
     const slidesData = window.LESSON_SLIDES || [];
 
+    // Absolute URL of the shared dialogue player, so slides that declare a
+    // <base href="..."> still load it (relative srcs would be rewritten).
+    const ttsScriptUrl = new URL('assets/js/tts.js', window.location.href).href;
+
     // Sidebar titles, one per slide (keep in sync with slides-data.js).
     const SLIDE_TITLES = [
         'Restaurant Complaints',
@@ -15,7 +19,11 @@
         'Restaurant Problems',
         'Undercooked Steak Surprise',
         'New Vocabulary 2',
-        'New Language',
+        'Apologies in a Restaurant',
+        'Put the words in the correct order',
+        'Write a complaint email',
+        'What have you learnt today?',
+        'Wrap-Up',
     ];
 
     const slideEls = slidesData.map((content, i) => {
@@ -28,7 +36,29 @@
             '<canvas class="annotation-layer" aria-label="Slide annotations"></canvas>' +
             '</div></div>';
         const iframe = slide.querySelector('iframe');
-        iframe.setAttribute('srcdoc', content);
+        // Inject the shared dialogue audio player into every slide so that
+        // buttons with class="tts-play" work inside the srcdoc iframe.
+        const ttsCss =
+            '<style>' +
+            '.tts-play{display:inline-flex;align-items:center;gap:.55rem;margin-top:1rem;padding:.7rem 1.15rem;' +
+            'border:0;border-radius:9999px;cursor:pointer;font-size:.95rem;font-weight:800;color:#fff;' +
+            'background:linear-gradient(135deg,#7c3aed,#4f46e5,#2563eb);' +
+            'box-shadow:0 12px 26px -12px rgba(79,70,229,.7);transition:transform .15s,box-shadow .15s;}' +
+            '.tts-play:hover{transform:translateY(-1px);box-shadow:0 16px 30px -12px rgba(79,70,229,.8);}' +
+            '.tts-play:active{transform:translateY(0);}' +
+            '.tts-play svg{width:1.15rem;height:1.15rem;}' +
+            '.tts-play.playing{background:linear-gradient(135deg,#ef4444,#dc2626);}' +
+            '.tts-play .tts-ico-stop{display:none;}' +
+            '.tts-play.playing .tts-ico-play{display:none;}' +
+            '.tts-play.playing .tts-ico-stop{display:inline;}' +
+            '</style>';
+        const withTts = content.indexOf('assets/js/tts.js') === -1
+            ? content.replace(/<\/body>/i,
+                ttsCss +
+                '<script>(function(){try{var u=window.parent.location.href.split(/[?#]/)[0];window.__TTS_BASE__=u.replace(/[^\\/]*$/,"");}catch(e){window.__TTS_BASE__="";}})();<\/script>' +
+                '<script src="' + ttsScriptUrl + '"><\/script></body>')
+            : content;
+        iframe.setAttribute('srcdoc', withTts);
         wrapper.appendChild(slide);
         return slide;
     });
